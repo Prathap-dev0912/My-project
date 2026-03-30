@@ -186,3 +186,5 @@ function VerifyOtpPage() {
 }
 
 export default VerifyOtpPage;
+
+export const dynamic = "force-dynamic";

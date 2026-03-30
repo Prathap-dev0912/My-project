@@ -1,0 +1,15 @@
+"use client";
+import { Toaster } from "sonner";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+
+export default function Provider({ children }: { children: React.ReactNode }) {
+  const queryClient = new QueryClient();
+  return (
+    <>
+      <QueryClientProvider client={queryClient}>
+        {children}
+        <Toaster richColors theme="light" position="top-center" />
+      </QueryClientProvider>
+    </>
+  );
+}
